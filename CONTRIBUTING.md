@@ -41,8 +41,8 @@ python -m playwright install chromium
 
 `make setup` and `make setup-browser` do the same on macOS and Linux. Without
 Playwright the browser tests are skipped; CI runs them, on Linux and Windows.
-`requirements-browser.txt` installs on 3.11.8 as well as on 3.15:
-`requirements-browser.in` holds pyee below 14, which needs 3.12.
+`requirements-browser.txt` installs on 3.11.8 as well as on 3.15 (Playwright
+1.66 and its one dependency, greenlet, support Python 3.10 and newer).
 
 The development tools are pinned to exact versions and their hashes, in
 `requirements-dev.txt` and `requirements-browser.txt`, so everyone (and CI)
