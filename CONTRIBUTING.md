@@ -155,3 +155,16 @@ runs it. Add a test for any server behavior you change, and a browser test
 for a change in what the page does. For a bug fix, add a test that fails
 without your fix first. `tests/test_server.py` shows how to run real HTTP
 requests against a live server on an ephemeral port.
+
+## Deviations from the standard
+
+What this repository does differently from the owner's other repositories,
+each with its reason:
+
+- Commit messages and pull request titles follow Conventional Commits, and
+  `pr-title.yml` checks the title: the squash merge makes the title the
+  commit on `main`, and the release notes are built from those commits.
+- Lint is a job in `ci.yml` instead of a workflow of its own, so one set of
+  required checks covers a pull request.
+- Dependabot updates the pip, pre-commit and GitHub Actions pins
+  (`.github/dependabot.yml`), because no starter owns them here.
